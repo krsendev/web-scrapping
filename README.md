@@ -1,2 +1,4 @@
 # web-scrapping
-Project web scrapping mata kuliah pengembangan aplikasi berbasis web
+Project Web Scrapping 
+Mata Kuliah Pengembangan Aplikasi Berbasis Web
+Dibuat oleh: Krisna Guntur Pamungkas | Informatika 4B1 | 241080200051
