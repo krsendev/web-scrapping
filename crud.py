@@ -33,7 +33,7 @@ def showAll():
     if not data:
         print("Not Found!")
     for country in data:
-        print(f"{country['id']}. {country['Country']} | Capital City: {country['Capital']} | Population: {country['Population']} | Area (km^2): {country['Area']}\n")
+        print(f"Country Id: {country['id']}\nCountry Name: {country['Country']}\nCapital City: {country['Capital']}\nPopulation: {country['Population']}\nArea (km^2): {country['Area']}\n")
 
 def editCountry(countryId, newCountryName, newCapitalCity, newPopulation, newArea):
     data = loadData()
