@@ -6,7 +6,7 @@
 </p>
 
 ## Gambaran Project
-<p>Project ini bertujuan untuk mengambil data negara dari website https://www.scrapethissite.com/pages/simple/ secara otomatis menggunakan teknik web scraping.</p>
+<p>Project ini bertujuan untuk mengambil data dari website https://www.scrapethissite.com/pages/simple/ secara otomatis menggunakan teknik web scraping.</p>
 <p>Data yang diambil meliputi nama negara, nama ibukota negara, jumlah populasi, dan luas area negara yang kemudian disimpan dalam file dengan format JSON.</p>
 <p>Selain itu dibuat juga program CRUD dengan Python sebagai media untuk melakukan pengelolaan data seperti melihat, menambah, mengedit, dan menghapus data pada file JSON.</p>
 
